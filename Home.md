@@ -1,3 +1,3 @@
-Welcome to the 3321TowerDefense wiki!
+# Welcome to the 3321TowerDefense wiki!
 
-![img.png](3321TowerDefense/images/dependencyDiagram.png)
+## Please navigate to the relevant documentation on the bar to the right.
