@@ -1,4 +1,4 @@
-# sequence diagrams
+# Sequence Diagrams
 
 ## Buy and Place Tower
 
