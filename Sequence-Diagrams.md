@@ -1,5 +1,3 @@
-# Sequence Diagrams
-
 ## Buy and Place Tower
 
 ![img.png](3321TowerDefense/images/buyAndPlaceTower.png)
